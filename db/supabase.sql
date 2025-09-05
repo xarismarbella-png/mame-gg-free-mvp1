@@ -1,0 +1,2 @@
+-- Placeholder schema; use the Sprint 1 schema if needed.
+-- You can paste the full schema we prepared earlier when you move off mock mode.
